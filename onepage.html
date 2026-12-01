@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <!-- Latest compiled and minified CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<!-- -->
+<!-- Latest compiled JavaScript -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<link rel="stylesheet" href="style.css">
+<style>
+    body {
+        background-color: #474747;
+    }
+   
+    </style>
+</head>
+<body>
+    <main class="container pt-5">
+<nav class="navbar navbar-expand-sm bg-dark navbar-dark sticky-top"><!-- barra de navegacao que fica fixa-->
+  <div class="container-fluid">
+    <a class="navbar-brand " href="#">Menu</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="collapsibleNavbar">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link" href="#inicial">Inicio</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#JSON">JSON</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#sintax">SYNTAXE</a>
+        </li>    
+        <li class="nav-item">
+          <a class="nav-link" href="#hobbies">VALUES</a>
+        </li>    
+        <li class="nav-item">
+          <a class="nav-link" href="#parse">PARSE</a>
+        </li>    
+         <li class="nav-item">
+          <a class="nav-link" href="#stringfy">STRINGIFY</a>
+        </li>    
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section id="inicial" class="container p-5 m-0 text-light rounded-bottom-5 " style="background-color: #44a8fa;"> <!-- container do portfolio-->
+<h1> JavasScript Objects Notation</h1>
+</section>
+<section id="JSON" class="container p-5 my-2 bg-light rounded-5"><!-- container do que sou   -->
+    <h2>O que é JSON?</h2>
+<p>JSON (JavaScript Object Notation) é um formato de dados usado para transmitir e armazenar dados de forma organizada e legível por máquinas. Ele é baseado na sintaxe de objetos JavaScript e é amplamente utilizado em APIs para enviar e receber dados entre diferentes sistemas. </p>
+ 
+ <div id="demo" class="carousel slide" data-bs-ride="carousel">
+
+ 
+ 
+  <!-- The slideshow/carousel -->
+  <div class="carousel-inner"> <!--primeira imagem de json-->
+    <div class="carousel-item active">
+      <img id="imagem" src="json.png" alt="png" class="w-50 d-flex justify-content-center align-items-center">
+ 
+</div>
+    <div class="carousel-item"><!-- segunda imagem de json-->
+      <img id="imagem"src="json2.png" alt="los angeles" class="w-50 d-flex justify-content-center align-items-center">
+   
+</div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#demo" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#demo" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</section>
+
+<section id="sintax"class="container p-5 my-1 bg-light rounded-5 mt-3">
+    <h2>JSON syntax</h2>
+<p>As regras de sintaxe são rígidas: as chaves devem ser strings entre aspas duplas, vírgulas à direita quebram a sintaxe e não é permitida a sintaxe de comentários. <br>
+ <strong>exemplo de syntaxe:</strong><br>
+ 
+</p>
+<div class="flip-card">
+    <div class="flip-card-inner">
+  <div class="flip-card-front "> 
+    <img src="exemplo1.png" alt="imagem de json" ></div>
+ <div class="flip-card-back" style="background-color: #3d3d3d">
+     
+    <p>Exemplo de objeto JSON, com string, número e booleano. </p> </div>
+  </div>
+  </div>
+  
+  <div class="flip-card">
+    <div class="flip-card-inner">
+  <div class="flip-card-front "> 
+    <img src="exemplo2.png" alt="imagem do json2" ></div>
+ <div class="flip-card-back" style="background-color: #3d3d3d">
+     
+    <p>Exemplo de uma lista em JSON  </p> </div>
+  </div>
+  </div>
+  <div class="flip-card">
+    <div class="flip-card-inner">
+  <div class="flip-card-front"> 
+    <img src="exemplo3.png" alt="HTML" ></div>
+ <div class="flip-card-back" style="background-color: #3d3d3d">
+     
+    <p>Exemplo de um objeto dentro de outro objeto em JSON.</p> </div>
+  </div>
+  </div>
+</section>
+
+<section id="hobbies" class="container p-5 my-2 bg-light rounded-5">
+    <h2>JSON Values</h2>
+<p>Os valores em JSON podem ser strings, números, booleanos, objetos ou arrays (lembrando que pode ter objetos dentro de objetos e arrays dentro de arrays.).</p>
+<img src="values.png" alt="valores" class="w-50 d-flex justify-content-center align-items-center">
+ <div class="grid">
+  <div class="item"><strong>VALOR</strong></div>
+  <div class="item"><strong>EXEMPLO</strong></div>
+  <div class="item">STRING ----></div>
+  <div class="item">"nome" : "Luis"</div>
+  <div class="item">NÚMERO ----></div>
+  <div class="item">"idade" : "18</div>
+  <div class="item">BOOLEANO ----></div>
+  <div class="item">"ativo" : true</div>
+  <div class="item">LISTA ----></div>
+  <div class="item">"notas": [8.5, 9.0]</div>
+  <div class="item">NULO ----></div>
+  <div class="item">"perfil" : null</div>
+ 
+</div>
+</section>
+
+<section id="parse" class="container p-5 my-1 bg-light rounded-5 mt-3">
+  <h2>JSON PARSE</h2>
+  <p>Conseguimos converter o texto do JSON para um objeto em JavaScript, isso permite manipular os dados da forma que queremos, criamos uma variavel e chamamos ela pelo indice do JSON, conforme o exemplo.</p>
+  <img src="exemploparse.png" alt="exemplo de JSON parse metodo" class="w-100 d-flex justify-content-center align-items-center">
+</section>
+<section id="stringfy" class="container p-5 my-1 bg-light rounded-5 mt-3">
+  <h2>JSON STRINGIFY</h2>
+<p>Ao contrário do JSON PARSE, o JSON STRINGIFY nos permite converter um objeto em JavaScript para o formato JSON, isso permite enviar os dados para um servidor ou armazenar em um arquivo(por ser texto), criamos uma variavel e chamamos ela pelo indice do objeto, conforme o exemplo.</p>
+<img src="exemplostringfy.png" alt="exemplo de JSON stringfy" class="w-100 d-flex justify-content-center align-items-center">
+    </main>
+    <footer>
+        
+    </footer>
+    <script>
+            $('.flip-card').on('click', function() {
+                $(this).find('.flip-card-inner').toggleClass('flipped');
+            });
+        </script>
+</body>
+</html>
